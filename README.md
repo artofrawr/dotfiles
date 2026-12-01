@@ -9,6 +9,7 @@ Includes configuration for:
 - tmux (tpm)
 - neovim (LazyVim)
 - Homebrew packages (`homebrew/Brewfile`)
+- `~/.hushlogin` (hides the "Last login" message in new terminal sessions)
 
 Install via
 
